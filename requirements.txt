@@ -1,0 +1,37 @@
+# API
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+alembic
+psycopg2-binary
+asyncpg
+
+# Vector DB
+chromadb
+
+# PDF Parsing
+pymupdf
+pdfplumber
+
+# Embeddings & LLM
+openai
+sentence-transformers
+transformers
+torch
+
+# AWS
+boto3
+
+# Auth
+python-jose[cryptography]
+passlib[argon2]
+python-multipart
+
+# Utils
+pydantic-settings
+python-dotenv
+loguru
+httpx
+pydantic[email]
