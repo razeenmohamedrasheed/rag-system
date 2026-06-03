@@ -12,11 +12,16 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
 
+    # logs
+    LOG_LEVEL: str = "INFO"
+    CLOUDWATCH_LOG_GROUP: str
+    CLOUDWATCH_LOG_STREAM: str
+
     # # AWS
-    # AWS_ACCESS_KEY_ID: str
-    # AWS_SECRET_ACCESS_KEY: str
-    # AWS_REGION: str
-    # AWS_S3_BUCKET_NAME: str
+    AWS_ACCESS_KEY_ID: str
+    AWS_SECRET_ACCESS_KEY: str
+    AWS_REGION: str
+    AWS_S3_BUCKET_NAME: str
 
     # # OpenAI
     # OPENAI_API_KEY: str = ""

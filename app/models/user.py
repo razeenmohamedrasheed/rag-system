@@ -23,3 +23,4 @@ class User(Base):
     # relationships
     role = relationship("Role", back_populates="users")
     sessions = relationship("Session", back_populates="user", cascade="all, delete")
+    documents = relationship("Document", back_populates="user", cascade="all, delete")

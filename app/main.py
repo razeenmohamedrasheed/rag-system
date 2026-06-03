@@ -4,6 +4,7 @@ from sqlalchemy import text
 from app.database.session import get_db
 from app.api.v1.authentication.router import router as authentication_router
 from app.api.v1.registration.router import router as registration_router
+from app.api.v1.documents.router import router as documents_router
 import app.models
 
 app = FastAPI()
@@ -19,3 +20,4 @@ def health_check(db: Session = Depends(get_db)):
 
 app.include_router(registration_router)
 app.include_router(authentication_router)
+app.include_router(documents_router)
