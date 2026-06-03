@@ -1,13 +1,13 @@
 from datetime import datetime, timedelta
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from jose import jwt, JWTError
 from fastapi import HTTPException, status
 from app.core.config import settings
-
-
+ 
 class JWTHandler:
 
     ALGORITHM = "HS256"
-
+    oauth2_scheme = HTTPBearer()
     @classmethod
     def create_access_token(cls, user_id: str, role_id: int) -> str:
         payload = {

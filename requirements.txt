@@ -35,3 +35,4 @@ python-dotenv
 loguru
 httpx
 pydantic[email]
+pymupdf
